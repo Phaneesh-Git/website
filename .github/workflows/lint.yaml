@@ -8,12 +8,12 @@ on:
 
 jobs:
   yamllint:
-    uses: Phaneesh-Git/Website/.github/workflows/reuse-flow/reusable-yamllint.yaml # v3.7.3
+    uses: Phaneesh-Git/Phaneesh-Git.github.io/.github/workflows/reuse-flow/reusable-yamllint.yaml # v3.7.3
     with:
       yamllint-args: "--config-file=.yamllint.yaml"
 
   actionlint:
-    uses: Phaneesh-Git/Website/.github/workflows/reuse-flow/reusable-actionlint.yaml # v3.7.3
+    uses: Phaneesh-Git/Phaneesh-Git.github.io/.github/workflows/reuse-flow/reusable-actionlint.yaml # v3.7.3
   #shellcheck:
    # uses: mirceanton/reusable-workflows/.github/workflows/reusable-shellcheck.yaml@a250168bca02c9de8d5bba45c0f5fa6d09892eed # v3.7.3
   #markdownlint:
