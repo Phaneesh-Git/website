@@ -2,7 +2,7 @@
 ## ================================================================================================
 ## URL Settings
 ## ================================================================================================
-url: https://Phaneesh-Git.github.io
+url: https://Phaneesh-Git.com
 baseurl: ""  # ??
 
 
@@ -32,8 +32,8 @@ social_preview_image: assets/img/icon.png
 social:
   name: Phaneesh Yalavarthi
   email: yphaneesh@icloud.com
-  links: [ https://www.Phaneesh-Git.github.io ]
-github:
+  links: [ https:// ]
+github
   username: Phaneesh-Git
 
 ## ================================================================================================
