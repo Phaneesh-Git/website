@@ -1,4 +1,4 @@
-name: Deploy to GitHub Pages
+name: Build and Deploy Jekyll Site
 
 on:
   push:
@@ -10,21 +10,20 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout source
+      - name: Checkout code
         uses: actions/checkout@v3
 
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.1'
+          ruby-version: '3.1'  # adjust if needed
 
-      - name: Install dependencies
+      - name: Install Jekyll and Bundler
         run: |
-          gem install bundler
-          bundle install
+          gem install bundler jekyll
 
-      - name: Build site
-        run: bundle exec jekyll build
+      - name: Build Jekyll site
+        run: jekyll build
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v3
