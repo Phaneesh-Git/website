@@ -14,5 +14,5 @@ on:
 
 jobs:
   release:
-    uses: Phaneesh-Git/Phaneesh-Git.github.io/.github/workflows/reuse-flow/reusable-release-calver.yaml # v3.7.3
+    uses: Phaneesh-Git/Phaneesh-Git.github.io/.github/workflows/reuse-flow/reusable-release-calver.yaml # v3.7.4
     secrets: inherit
