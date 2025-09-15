@@ -1,0 +1,22 @@
+---
+# yaml-language-server: $schema=https://json.schemastore.org/github-workflow.json
+name: Lint
+
+on:
+  workflow_dispatch: {}
+  pull_request: {}
+
+jobs:
+  yamllint:
+    uses: mirceanton/reusable-workflows/.github/workflows/reusable-yamllint.yaml@a250168bca02c9de8d5bba45c0f5fa6d09892eed # v3.7.3
+    with:
+      yamllint-args: "--config-file=.yamllint.yaml"
+
+  actionlint:
+    uses: mirceanton/reusable-workflows/.github/workflows/reusable-actionlint.yaml@a250168bca02c9de8d5bba45c0f5fa6d09892eed # v3.7.3
+  shellcheck:
+    uses: mirceanton/reusable-workflows/.github/workflows/reusable-shellcheck.yaml@a250168bca02c9de8d5bba45c0f5fa6d09892eed # v3.7.3
+  markdownlint:
+    uses: mirceanton/reusable-workflows/.github/workflows/reusable-markdownlint.yaml@a250168bca02c9de8d5bba45c0f5fa6d09892eed # v3.7.3
+  commitlint:
+    uses: mirceanton/reusable-workflows/.github/workflows/reusable-commitlint.yaml@a250168bca02c9de8d5bba45c0f5fa6d09892eed # v3.7.3
