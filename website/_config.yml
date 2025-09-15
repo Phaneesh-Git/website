@@ -2,7 +2,7 @@
 ## ================================================================================================
 ## URL Settings
 ## ================================================================================================
-url: https://mirceanton.com
+url: https://Phaneesh-Git.github.io
 baseurl: ""  # ??
 
 
@@ -17,23 +17,24 @@ theme_mode: dark
 ## Locale Settings
 ## ================================================================================================
 lang: en
-timezone: Europe/Bucharest
+timezone: Pacific/Auckland
 
 
 ## ================================================================================================
 ## Site Metadata
 ## ================================================================================================
-title: Mircea Anton
-tagline: DevOps by day, HomeOps by night!
-description: In this blog I share my insights and experiences in the realm of devops and the tools and technologies I use in my home lab.
+title: Phaneesh Yalavarthi
+tagline: DevSecOps and Cloud Enthusiast
+description: I am a technology enthusiast with interest in cloud technologies and Infrastructure.
+Future Goals: Learn more technologies - GCP andKubernetes Security.
 avatar: assets/img/icon.png
 social_preview_image: assets/img/icon.png
 social:
-  name: Mircea-Pavel Anton
-  email: hi@mirceanton.com
-  links: [ https://www.mirceanton.com ]
+  name: Phaneesh Yalavarthi
+  email: yphaneesh@icloud.com
+  links: [ https://www.Phaneesh-Git.github.io ]
 github:
-  username: mirceanton
+  username: Phaneesh-Git
 
 ## ================================================================================================
 ## SEO Settings
@@ -56,7 +57,7 @@ paginate: 10
 comments:
   provider: giscus
   giscus:
-    repo: mirceanton/website
+    repo: Phaneesh-Git/website
     repo_id: R_kgDOLUY-RA
     category: Announcements
     category_id: DIC_kwDOLUY-RM4CdWUH

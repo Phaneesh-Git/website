@@ -27,7 +27,7 @@ concurrency:
 
 jobs:
   renovate:
-    uses: mirceanton/reusable-workflows/.github/workflows/reusable-renovate.yaml@a250168bca02c9de8d5bba45c0f5fa6d09892eed # v3.7.3
+    uses: Phaneesh-Git/Website/.github/workflows/reuse-flow/reusable-renovate.yaml # v3.7.3
     secrets: inherit
     with:
       dry-run: "${{ inputs.dry-run == true || github.event_name == 'pull_request' }}"

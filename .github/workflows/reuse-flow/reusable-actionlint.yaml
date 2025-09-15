@@ -1,0 +1,58 @@
+---
+# yaml-language-server: $schema=https://json.schemastore.org/github-workflow.json
+name: Reusable - ActionLint
+
+on:
+  workflow_call:
+    inputs:
+      go-version:
+        description: The version of golang to use.
+        type: string
+        required: false
+        default: stable
+      actionlint-version:
+        description: The version of actionlint to use.
+        type: string
+        required: false
+        default: latest
+      config-file:
+        description: Path to the actionlint config file (optional)
+        type: string
+        required: false
+        default: ""
+      extra-flags:
+        description: Additional CLI flags for actionlint
+        type: string
+        required: false
+        default: ""
+
+jobs:
+  actionlint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Setup Go
+        uses: actions/setup-go@0aaccfd150d50ccaeb58ebd88d36e91967a5f35b # v5.4.0
+        with:
+          go-version: ${{ inputs.go-version }}
+
+      - name: Install ActionLint
+        run: go install github.com/rhysd/actionlint/cmd/actionlint@${{ inputs.actionlint-version }}
+
+      - name: Run actionlint
+        shell: bash
+        run: |
+          set -xe
+          read -ra ARGS <<< "${{ inputs.extra-flags }}"
+
+          if [[ -n "${{ inputs.config-file }}" ]]; then
+            echo "Using provided config file: ${{ inputs.config-file }}"
+            ARGS+=("-config-file" "${{ inputs.config-file }}")
+          else
+            echo "Using no configuration file."
+          fi
+
+          # Execute command with all arguments
+          actionlint "${ARGS[@]}"
